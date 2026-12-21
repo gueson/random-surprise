@@ -233,6 +233,7 @@ export const websites: Website[] = [
   { id: '176', url: 'https://musical.toys/toys/pendulum-waves/', name: 'Pendulum Waves', category: 'fun', isApproved: true, description: 'Mesmerizing pendulum animation' },
   { id: '177', url: 'https://musical.toys', name: 'Musical Toys', category: 'fun', isApproved: true, description: 'Collection of musical toys' },
   { id: '178', url: 'https://www.boredbutton.com/', name: 'Bored Button', category: 'fun', isApproved: true, description: 'Press the button when you are bored' },
+  { id: '179', url: 'https://catplay.games/#your-cat', name: 'Catplay', category: 'fun', isApproved: true, description: 'Pet a photo of your own cat and scratch a favorite spot to make hearts appear' },
 ];
 
 export const getApprovedWebsites = (): Website[] => {
